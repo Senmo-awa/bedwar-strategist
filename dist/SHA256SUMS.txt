@@ -1,0 +1,5 @@
+7bc8ba5f3f31bf6526cf0f8103b64c91e65c0508885d42065e49f581ea41a574  bedwar-strategist-0.1.0-dev.jar
+e377780f57693fde81bbe62377bdb5416112045f41b9a41020b58608d7ed97c2  bedwar-strategist-1.0.0+mc1.21.10.jar
+a493b45cb03029021d985fd6ea5edd6aca26b7f037ee5c710e4f22e7409a9e87  bedwar-strategist-1.0.0+mc1.21.11.jar
+5c3fb211ab0cf5beb88cb27dcf6b0bf00e151f606d7f6cf6f6a04bd0905ec680  bedwar-strategist-1.0.0+mc1.21.8.jar
+fc02730d109761582441bcabe870dec970ffc5ff6be20f8219e28065dd01952b  bedwar-strategist-1.0.0+mc1.21.9.jar

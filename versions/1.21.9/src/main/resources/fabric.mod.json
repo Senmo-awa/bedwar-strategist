@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "bedwar_strategist",
+  "version": "${version}",
+  "name": "起床战争战术家",
+  "description": "为起床战争打造的快捷消息系统。",
+  "authors": [
+    "Senmo"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Senmo-awa/bedwar-strategist",
+    "sources": "https://github.com/Senmo-awa/bedwar-strategist"
+  },
+  "license": "MIT",
+  "icon": "assets/bedwar_strategist/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.senmo.bedwarstrategist.BedwarStrategistClient"
+    ],
+    "modmenu": [
+      "com.senmo.bedwarstrategist.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "bedwar_strategist.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.9",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": ">=16.0.0"
+  }
+}
