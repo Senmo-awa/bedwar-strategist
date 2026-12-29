@@ -3,7 +3,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$Versions = @("1.21.8", "1.21.9", "1.21.10", "1.21.11")
+$Versions = @("1.21.8", "1.21.9", "1.21.10", "1.21.11", "26.1.2", "26.2", "26.3", "26.4.1")
 $Root = Split-Path -Parent $PSScriptRoot
 
 foreach ($v in $Versions) {
@@ -19,7 +19,10 @@ foreach ($v in $Versions) {
         Pop-Location
     }
 
-    $jar = Join-Path $Root "versions\$v\build\libs\bedwar-strategist-$Version.jar"
+    $jar = Join-Path $Root "versions\$v\build\libs\$v\bedwar-strategist-$Version.jar"
+    if (-not (Test-Path $jar)) {
+        $jar = Join-Path $Root "versions\$v\build\libs\bedwar-strategist-$Version.jar"
+    }
     if (-not (Test-Path $jar)) {
         throw "Missing build output: $jar"
     }

@@ -2,7 +2,7 @@
 
 > **为起床战争打造的快捷消息系统。**
 
-[![Minecraft 1.21.8–1.21.11](https://img.shields.io/badge/Minecraft-1.21.8%E2%80%931.21.11-blue.svg)](#支持的版本)
+[![Minecraft 1.21.8–26.4.1](https://img.shields.io/badge/Minecraft-1.21.8%E2%80%9326.4.1-blue.svg)](#支持的版本)
 [![Fabric](https://img.shields.io/badge/Loader-Fabric-DBB69B.svg)](#安装)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
@@ -71,10 +71,10 @@
 
 ## 安装
 
-1. 准备 **Minecraft 1.21.8 / 1.21.9 / 1.21.10 / 1.21.11** 对应的 Fabric Loader（`>= 0.20.1`）与 Java 21。
+1. 准备对应的 **Minecraft** 版本与 Fabric Loader（`>= 0.20.1`）：1.21.8–1.21.11 需要 Java 21，26.1.2–26.4.1 需要 Java 25。
 2. 在 `mods` 文件夹中放入：
    - 与你游戏版本对应的 [Fabric API](https://modrinth.com/mod/fabric-api)（见下方版本表）。
-   - [Mod Menu](https://modrinth.com/mod/modmenu) 17.x / 16.x / 15.x（可选，配置入口靠它；Mod Menu 还需要安装它自己的依赖 Text Placeholder API）。
+   - [Mod Menu](https://modrinth.com/mod/modmenu)（可选，配置入口靠它；Mod Menu 还需要安装它自己的依赖 Text Placeholder API）。
    - 本模组的 jar：`bedwar-strategist-1.0.0+mc<你的游戏版本>.jar`。
 3. 启动游戏即可。
 
@@ -82,14 +82,18 @@
 
 ### 支持的版本
 
-| Minecraft | 模组文件 | Fabric API | Mod Menu（可选） |
-| --- | --- | --- | --- |
-| 1.21.11 | `bedwar-strategist-1.0.0+mc1.21.11.jar` | `0.141.7+1.21.11` | `17.0.1` |
-| 1.21.10 | `bedwar-strategist-1.0.0+mc1.21.10.jar` | `0.138.4+1.21.10` | `16.0.1` |
-| 1.21.9 | `bedwar-strategist-1.0.0+mc1.21.9.jar` | `0.134.1+1.21.9` | `16.0.1` |
-| 1.21.8 | `bedwar-strategist-1.0.0+mc1.21.8.jar` | `0.136.1+1.21.8` | `15.0.2` |
+| Minecraft | 模组文件 | Fabric API | Mod Menu（可选） | Java |
+| --- | --- | --- | --- | --- |
+| 26.4.1 | `bedwar-strategist-1.0.0+mc26.4.1.jar` | `0.170.1+26.4.1` | `22.0.0-rc.3` | 25 |
+| 26.3 | `bedwar-strategist-1.0.0+mc26.3.jar` | `0.170.0+26.3` | `21.0.3` | 25 |
+| 26.2 | `bedwar-strategist-1.0.0+mc26.2.jar` | `0.161.2+26.2` | `20.0.5` | 25 |
+| 26.1.2 | `bedwar-strategist-1.0.0+mc26.1.2.jar` | `0.155.5+26.1.2` | `18.0.2` | 25 |
+| 1.21.11 | `bedwar-strategist-1.0.0+mc1.21.11.jar` | `0.141.7+1.21.11` | `17.0.1` | 21 |
+| 1.21.10 | `bedwar-strategist-1.0.0+mc1.21.10.jar` | `0.138.4+1.21.10` | `16.0.1` | 21 |
+| 1.21.9 | `bedwar-strategist-1.0.0+mc1.21.9.jar` | `0.134.1+1.21.9` | `16.0.1` | 21 |
+| 1.21.8 | `bedwar-strategist-1.0.0+mc1.21.8.jar` | `0.136.1+1.21.8` | `15.0.2` | 21 |
 
-每个版本使用独立的 jar，请按游戏版本下载对应文件，不要混用。
+每个版本使用独立的 jar，请按游戏版本下载对应文件，不要混用。26.x 的 jar 使用 Java 25 字节码，1.21.x 使用 Java 21 字节码。
 
 ## 常见问题
 
